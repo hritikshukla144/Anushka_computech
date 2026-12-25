@@ -1,0 +1,13 @@
+{
+  "name": "anushka-tracker-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Anushka Computech - Stock & Dispatch Tracker (standalone app)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "pg": "^8.13.0"
+  }
+}
